@@ -1,0 +1,12 @@
+.env
+.venv/
+data/
+node_modules/
+frontend/dist/
+frontend/public/samples/
+frontend/public/vision/
+__pycache__/
+.pytest_cache/
+test-results/
+playwright-report/
+*.pyc

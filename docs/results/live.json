@@ -1,0 +1,57 @@
+{
+  "browser": "156.0.8078.79",
+  "input": "Bundled scan-sequence.mp4, played in browser",
+  "runs": [
+    {
+      "status": "completed",
+      "source": "sample-feed",
+      "reason": "operator_stop",
+      "width": 640,
+      "height": 640,
+      "duration_s": 6.45,
+      "samples": 62,
+      "detection_frames": 39,
+      "max_faces": 1,
+      "brightness": 19.59,
+      "sharpness": 518.37,
+      "inference_ms": 15.14,
+      "sampling_fps": 9.56,
+      "jitter_ms": 10.5,
+      "detector": "MediaPipe BlazeFace short-range v1"
+    },
+    {
+      "status": "completed",
+      "source": "sample-feed",
+      "reason": "operator_stop",
+      "width": 640,
+      "height": 640,
+      "duration_s": 6.28,
+      "samples": 62,
+      "detection_frames": 40,
+      "max_faces": 1,
+      "brightness": 19.24,
+      "sharpness": 501.24,
+      "inference_ms": 9.79,
+      "sampling_fps": 9.73,
+      "jitter_ms": 6.13,
+      "detector": "MediaPipe BlazeFace short-range v1"
+    },
+    {
+      "status": "completed",
+      "source": "sample-feed",
+      "reason": "operator_stop",
+      "width": 640,
+      "height": 640,
+      "duration_s": 6.28,
+      "samples": 61,
+      "detection_frames": 38,
+      "max_faces": 1,
+      "brightness": 19.52,
+      "sharpness": 522.67,
+      "inference_ms": 11.11,
+      "sampling_fps": 9.7,
+      "jitter_ms": 6.42,
+      "detector": "MediaPipe BlazeFace short-range v1"
+    }
+  ]
+}
